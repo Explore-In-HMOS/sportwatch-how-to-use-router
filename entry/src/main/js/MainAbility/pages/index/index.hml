@@ -1,0 +1,6 @@
+<div class="container">
+    <text class="title">
+        {{ title }}
+    </text>
+    <input class="input" type="button" @click="gotoSecondPage">Go to second page</input>
+</div>

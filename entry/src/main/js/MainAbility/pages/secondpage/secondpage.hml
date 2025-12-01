@@ -1,0 +1,6 @@
+<div class="container">
+    <text class="title">
+        {{ title }}
+    </text>
+    <input class="input" type="button" @click="gotoHomePage">Go to home page</input>
+</div>
